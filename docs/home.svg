@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#123248"/><stop offset="1" stop-color="#54b2b4"/>
+  </linearGradient>
+</defs>
+<rect width="800" height="480" fill="#091e2d"/>
+<g font-family="sans-serif" fill="#f3fbff">
+<text x="32" y="49" font-size="32" fill="#f3fbff">Home</text>
+<text x="652" y="44" font-size="16" fill="#abc8d5">DEMO DATA</text>
+<rect x="304" y="82" width="472" height="236" rx="18" fill="url(#sky)"/>
+<circle cx="640" cy="170" r="44" fill="#ffe5ae"/>
+<path fill="#276379" d="M304 192L398 129 564 241 730 159 776 188V290H304Z"/>
+<path fill="#184359" d="M304 172L541 251 776 211V300H304Z"/>
+<path fill="#102f43" d="M304 229L515 253 776 239V300Q776 318 758 318H322Q304 318 304 300Z"/>
+<path fill="#4a7685" d="M545 248Q690 261 473 318H376Q653 260 545 248Z"/>
+<path stroke="#fdf1cc" stroke-width="3" stroke-dasharray="14 12" fill="none" d="M423 318Q657 261 548 249"/>
+<text x="32" y="132" font-size="21" fill="#abc8d5">Estimated range</text>
+<text x="32" y="204" font-size="52" fill="#f3fbff">168 km</text>
+<text x="32" y="263" font-size="21" fill="#abc8d5">Battery</text>
+<text x="32" y="304" font-size="32" fill="#76efcb">72 %</text>
+<text x="304" y="389" font-size="20" fill="#abc8d5">Motor power</text>
+<text x="304" y="433" font-size="32" fill="#f3fbff">0 kW</text>
+<rect x="24" y="342" width="240" height="114" rx="14" fill="#76efcb"/>
+<text x="50" y="408" font-size="26" fill="#091e2d">Energy  →</text>
+</g></svg>
